@@ -14,6 +14,7 @@ then read [How a Swoole server runs Symfony](How-a-Swoole-server-runs-Symfony) w
 | [Task workers and Messenger](Task-workers-and-Messenger) | run work after the response without a message broker |
 | [Server features](Server-features) | use the health check, API server, access logs, sessions and static files |
 | [Building your own image](Building-your-own-image) | compile the extensions and package an application for production |
+| [Performance settings](Performance-settings) | turn on the JIT the right way, and decide about io_uring |
 | [Known issues](Known-issues) | see the workarounds the demo carries for swoole-bundle v0.37.0 |
 
 ## Versions

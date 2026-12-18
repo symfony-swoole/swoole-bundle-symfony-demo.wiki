@@ -12,6 +12,7 @@
 
 **Taking it further**
 - [Building your own image](Building-your-own-image)
+- [Performance settings](Performance-settings)
 - [Known issues](Known-issues)
 
 **Elsewhere**
