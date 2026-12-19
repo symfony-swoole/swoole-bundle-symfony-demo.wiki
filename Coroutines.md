@@ -70,12 +70,12 @@ for limits, compile processors and the special tags.
 
 - **The kernel trait.** `src/Kernel.php` uses `CoroutinesSupportingKernel` and implements `WarmableInterface`.
   On Symfony 8.1+ it has to win over `MicroKernelTrait`'s `initializeContainer()` and `getContainerBaseClass()`
-  with `insteadof`. With coroutines off it changes nothing, so the demo uses one kernel for every environment.
+  with `insteadof`. With coroutines off it only starts z-engine (see [Known issues](Known-issues)), so the demo uses one kernel for
+  every environment.
 - **[lisachenko/z-engine](https://github.com/lisachenko/z-engine)** and the `ffi` extension. The proxies extend
   your service classes, and z-engine removes `final` from them at run time through FFI. z-engine has one release
   line per PHP minor version, which is why `composer.json` requires
   `8.4.x-dev || 8.5.x-dev || 8.6.x-dev` - see [Known issues](Known-issues) for why branches and not releases.
-- **`symfony/http-client`** and the Symfony exception handler: see [Known issues](Known-issues).
 
 ## Limits worth knowing
 

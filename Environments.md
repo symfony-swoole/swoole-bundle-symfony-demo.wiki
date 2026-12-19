@@ -12,7 +12,6 @@ PROD_APP_ENV=prod docker compose --profile prod up prod  # prod, in the producti
 | HTTP workers | 2 | 2 | 1 |
 | Coroutines | off | off | **on** |
 | API server (port 9200) | on | off | off |
-| Exception handler | bundle default | bundle default | Symfony's |
 | Logs | text | JSON | JSON |
 | Started by | `swoole:server:watch` (dev container) | `swoole:server:run` | either |
 
