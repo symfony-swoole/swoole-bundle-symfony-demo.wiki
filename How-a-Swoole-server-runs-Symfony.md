@@ -41,6 +41,7 @@ What this means in practice:
 - **Connections go stale.** A database connection opened in one request is still open hours later, and the
   server may have closed it. Doctrine users should look at
   [swoole-bundle/resetter-bundle](https://github.com/symfony-swoole/resetter-bundle), which pings and reconnects.
+  The demo's [`/doctrine`](http://localhost:9501/doctrine) page shows it open a connection that MySQL closed.
 - **`exit()` and `die()` stop the worker**, not the request.
 - **Code changes need a restart.** `swoole:server:watch` does that for you in development; in production,
   deploy a new container or reload the workers.

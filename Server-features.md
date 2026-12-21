@@ -61,7 +61,7 @@ sends that channel to stdout and everything else to stderr ([`monolog.yaml`](htt
 ```
 
 The format is configurable: [docs](https://github.com/symfony-swoole/swoole-bundle/blob/develop/docs/swoole-access-logs.md).
-In swoole-bundle v0.37.1 they still need `webmozart/assert` installed - see [Known issues](Known-issues).
+Before swoole-bundle v0.38.0 they also needed `webmozart/assert` installed: see [Known issues](Known-issues#fixed-in-v0380).
 
 ## Worker on every log line
 

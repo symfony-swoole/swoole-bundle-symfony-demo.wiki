@@ -15,13 +15,13 @@ then read [How a Swoole server runs Symfony](How-a-Swoole-server-runs-Symfony) w
 | [Server features](Server-features) | use the health check, API server, access logs, sessions and static files |
 | [Building your own image](Building-your-own-image) | compile the extensions and package an application for production |
 | [Performance settings](Performance-settings) | turn on the JIT the right way, and decide about io_uring |
-| [Known issues](Known-issues) | see the workarounds the demo carries for swoole-bundle v0.37.1, and what v0.37.1 fixed |
+| [Known issues](Known-issues) | see the workarounds the demo carries for swoole-bundle v0.38.0, and what v0.38.0 and v0.37.1 fixed |
 
 ## Versions
 
 | | |
 | --- | --- |
-| swoole-bundle | 0.37.1 |
+| swoole-bundle | 0.38.0 |
 | Symfony | 8.2 |
 | PHP | 8.4, 8.5, 8.6 (NTS and ZTS) |
 | OpenSwoole | 26.11.1 |
